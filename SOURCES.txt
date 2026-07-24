@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+setup.cfg
+src/agentic_prototype.egg-info/PKG-INFO
+src/agentic_prototype.egg-info/SOURCES.txt
+src/agentic_prototype.egg-info/dependency_links.txt
+src/agentic_prototype.egg-info/entry_points.txt
+src/agentic_prototype.egg-info/requires.txt
+src/agentic_prototype.egg-info/top_level.txt
+tests/test_workflow.py
